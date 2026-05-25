@@ -1,0 +1,9 @@
+{
+  "source_file": "5.2.+Luat+So+huu+tri+tue+sua+doi.pdf",
+  "chunk_size": 200,
+  "chunk_overlap": 50,
+  "chunk_count": 292,
+  "index_dir": "E:\\QUACHTUANANH\\Code\\Copilot\\RAG\\legal-rag-platform\\backend\\faiss_index_legal_shtt",
+  "embedding_backend": "CloudflareEmbeddings",
+  "embedding_dim": 1024
+}

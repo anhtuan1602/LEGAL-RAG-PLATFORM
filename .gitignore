@@ -1,0 +1,8 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+backend/faiss_index_leagl_shtt/
